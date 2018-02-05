@@ -1,4 +1,4 @@
-Welcome to the teaching wiki!
+Welcome to the C/C++ teaching wiki!
 
 ## Comments after Day 1
 
